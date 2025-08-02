@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            Navbar
+            <img src="data:image/webp;base64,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" alt="">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./escola.html">Escola</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./professor.html">Professor</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./aluno.html">Alunos</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<div class="container">
+    <h1>Escolas Cadastrados</h1>
+    <table>
+        <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Telefone</th>
+        </tr>
+        </thead>
+        <tbody id="escola-tbody">
+        <!-- Os dados dos escolas vão aparecer aqui -->
+        </tbody>
+    </table>
+
+</div>
+
+
+
+
+
+<!-- Remove the container if you want to extend the Footer to full width. -->
+<div class="container my-5">
+    <!-- Footer -->
+    <footer
+            class="text-center text-lg-start text-dark"
+            style="background-color: #ECEFF1"
+    >
+        <!-- Section: Social media -->
+        <section
+                class="d-flex justify-content-between p-4 text-white"
+                style="background-color: #21D192"
+        >
+            <!-- Left -->
+            <div class="me-5">
+                <span>Conecte-se conosco nas redes sociais:</span>
+            </div>
+            <!-- Left -->
+
+            <!-- Right -->
+            <div>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-google"></i>
+                </a>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="" class="text-white me-4">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <!-- Right -->
+        </section>
+        <!-- Section: Social media -->
+
+        <!-- Section: Links  -->
+        <section class="">
+            <div class="container text-center text-md-start mt-5">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <!-- Content -->
+                        <h6 class="text-uppercase fw-bold"> SENAI TREINAMENTOS</h6>
+                        <hr
+                                class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: #7c4dff; height: 2px"
+                        />
+                        <p>
+                            Aqui você pode usar linhas e colunas para organizar o conteúdo do seu rodapé.
+                            Lorem ipsum dolor sit amet,
+                            consectetur adipisicing elit.
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <!-- Links -->
+                        <h6 class="text-uppercase fw-bold">Produtos</h6>
+                        <hr
+                                class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: #7c4dff; height: 2px"
+                        />
+                        <p>
+                            <a href="#!" class="text-dark">MDBootstrap</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">MDWordPress</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">BrandFlow</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">Bootstrap Angular</a>
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <!-- Links -->
+                        <h6 class="text-uppercase fw-bold">Useful links</h6>
+                        <hr
+                                class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: #7c4dff; height: 2px"
+                        />
+                        <p>
+                            <a href="#!" class="text-dark">Sua conta</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">Torne-se um Afiliado</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">Taxas de Envio</a>
+                        </p>
+                        <p>
+                            <a href="#!" class="text-dark">Ajuda</a>
+                        </p>
+                    </div>
+                    <!-- Grid column -->
+
+                    <!-- Grid column -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <!-- Links -->
+                        <h6 class="text-uppercase fw-bold">Contact</h6>
+                        <hr
+                                class="mb-4 mt-0 d-inline-block mx-auto"
+                                style="width: 60px; background-color: #7c4dff; height: 2px"
+                        />
+                        <p><i class="fas fa-home mr-3"></i> Suzano, SP 08610-130, BR</p>
+                        <p><i class="fas fa-envelope mr-3"></i> auro_fernandes@hotmail.com</p>
+                        <p><i class="fas fa-phone mr-3"></i> + 55 11 9 7046 6061</p>
+                        <p><i class="fas fa-print mr-3"></i> + 55 19 9 9122 1326</p>
+                    </div>
+                    <!-- Grid column -->
+                </div>
+                <!-- Grid row -->
+            </div>
+        </section>
+        <!-- Section: Links  -->
+
+        <!-- Copyright -->
+        <div
+                class="text-center p-3"
+                style="background-color: rgba(0, 0, 0, 0.2)"
+        >
+            © 2025 Copyright:
+            <a class="text-dark" href="https://mdbootstrap.com/"
+            >MDBootstrap.com</a
+            >
+        </div>
+        <!-- Copyright -->
+    </footer>
+    <!-- Footer -->
+</div>
+<!-- End of .container -->
+
+<script src="escola.js">
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
